@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  streamlit-app:
+    image: elielecas/calculateur-vitrage:latest
+    container_name: calculateur-vitrage
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

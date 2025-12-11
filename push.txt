@@ -1,0 +1,6 @@
+docker build -t elielecas/calculateur-vitrage:latest ./app
+
+docker tag elielecas/calculateur-vitrage:latest elielecas/calculateur-vitrage:v1.0.0
+
+docker push elielecas/calculateur-vitrage:latest
+docker push elielecas/calculateur-vitrage:v1.0.0
